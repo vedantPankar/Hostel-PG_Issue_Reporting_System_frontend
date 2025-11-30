@@ -1,70 +1,99 @@
-# Getting Started with Create React App
+# 📌 PG / Hostel Issue Reporting System  
+A modern web application designed to help hostel/PG residents **report issues**, **track progress**, and allow administrators to manage and resolve problems efficiently.
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Built using **React, Redux Toolkit, React Router, and Tailwind CSS**.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Features
 
-### `npm start`
+### 🧑‍💼 Resident Features
+- Register & login  
+- Report maintenance issues  
+- Select category & priority  
+- Auto-fills user details (name, room number)  
+- Track issue status  
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 🛠 Admin Tools
+- Dashboard showing all issues  
+- Update issue status (Pending → In Progress → Resolved)  
+- Filter issues by status, category, and search  
+- Delete issues  
+- View detailed issue information  
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 💾 Storage
+- Uses **sessionStorage** for:
+  - User authentication  
+  - Issue storage  
+  - Login state  
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🖥️ Tech Stack
 
-### `npm run build`
+| Tech | Use |
+|------|------|
+| React.js | UI Components |
+| Redux Toolkit | Authentication State |
+| React Router | Routing |
+| Tailwind CSS | Styling |
+| Lucide Icons | Icons |
+| sessionStorage API | Temporary data storage |
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 📸 Screenshots
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### 🏠 Home Page
+!<img width="1988" height="2176" alt="Home" src="https://github.com/user-attachments/assets/287a9e73-0a23-4ae5-b2d3-f4a7e53239ba" />
 
-### `npm run eject`
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### 📊 Dashboard
+!<img width="1988" height="1594" alt="Dashboard" src="https://github.com/user-attachments/assets/2c9c5051-5e91-4949-84b0-583bcff617aa" />
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
+### 📝 Report Issue Form
+!<img width="1988" height="1842" alt="Report Issue" src="https://github.com/user-attachments/assets/4f432281-118f-447b-8ce8-8b48608d5d81" />
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 🔐 Authentication Flow
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Register
+- Stores user details in `sessionStorage`
 
-### Code Splitting
+### Login  
+- Validates credentials  
+- Saves login state in Redux + sessionStorage  
+- Redirects to Home  
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### Protected Routes  
+- `AuthLayout` prevents unauthorized access  
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 📝 Issue Reporting Flow
 
-### Making a Progressive Web App
+1. User fills out issue details  
+2. Auto-fills name, room number, timestamp  
+3. Saves issue to `sessionStorage`  
+4. Dashboard updates automatically  
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
+## 📦 Installation & Setup
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+```bash
+# Clone the repository
+git clone https://github.com/your-username/pg-issue-reporter.git
 
-### Deployment
+# Navigate into project
+cd pg-issue-reporter
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+# Install dependencies
+npm install
 
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+# Start the project
+npm start
